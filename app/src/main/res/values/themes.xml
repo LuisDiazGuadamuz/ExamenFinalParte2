@@ -1,0 +1,70 @@
+<resources>
+    <style name="Base.Theme.RotacionGanadoApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/beige_container</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+
+        <item name="colorSecondary">@color/green_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/beige_container</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+        <item name="colorSurface">@color/beige_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/beige_container</item>
+        <item name="android:colorBackground">@color/beige_surface</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.RotacionGanadoApp.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.RotacionGanadoApp.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.RotacionGanadoApp.Large</item>
+    </style>
+
+    <style name="Theme.RotacionGanadoApp" parent="Base.Theme.RotacionGanadoApp" />
+
+    <style name="ShapeAppearance.RotacionGanadoApp.Small" parent="ShapeAppearance.Material3.Corner.Small">
+        <item name="cornerSize">@dimen/corner_sm</item>
+    </style>
+
+    <style name="ShapeAppearance.RotacionGanadoApp.Medium" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerSize">@dimen/corner_md</item>
+    </style>
+
+    <style name="ShapeAppearance.RotacionGanadoApp.Large" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerSize">@dimen/corner_lg</item>
+    </style>
+
+    <style name="TextAppearance.RotacionGanadoApp.Headline24" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.RotacionGanadoApp.Title18" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.RotacionGanadoApp.Body15" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.RotacionGanadoApp.Label13" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.RotacionGanadoApp.Subtitle" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.RotacionGanadoApp.Button" parent="Widget.Material3.Button">
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/button_padding_vertical</item>
+        <item name="android:paddingBottom">@dimen/button_padding_vertical</item>
+    </style>
+</resources>

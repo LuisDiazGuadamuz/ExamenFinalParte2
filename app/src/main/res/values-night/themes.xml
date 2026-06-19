@@ -1,0 +1,13 @@
+<resources>
+    <style name="Base.Theme.RotacionGanadoApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_secondary</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">@color/green_primary_dark</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorSecondary">@color/brown_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">#1E241F</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:colorBackground">#1A201B</item>
+    </style>
+</resources>

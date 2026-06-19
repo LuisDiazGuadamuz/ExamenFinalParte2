@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardRotacion"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_md"
+    app:cardBackgroundColor="@color/white_soft"
+    app:cardCornerRadius="@dimen/corner_md"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:id="@+id/contenedorRotacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_lg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:contentDescription="@string/estado_con_ganado"
+                android:src="@drawable/ic_cow_minimal" />
+
+            <TextView
+                android:id="@+id/tvNombrePotreroRotacion"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/placeholder_nombre_potrero"
+                android:textAppearance="@style/TextAppearance.RotacionGanadoApp.Title18" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvEstadoPotrero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textAppearance="@style/TextAppearance.RotacionGanadoApp.Title18"
+            android:text="@string/placeholder_estado_verde"
+            />
+
+        <TextView
+            android:id="@+id/tvIndicacionSeleccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textAppearance="@style/TextAppearance.RotacionGanadoApp.Label13"
+            android:text="@string/placeholder_toque_seleccionar"
+            />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

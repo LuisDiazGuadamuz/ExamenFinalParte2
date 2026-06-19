@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#4F6F52</color>
+    <color name="green_primary_dark">#3A533D</color>
+    <color name="green_secondary">#7A8F55</color>
+    <color name="brown_accent">#8C6D4D</color>
+    <color name="beige_surface">#F8F4EC</color>
+    <color name="beige_container">#EFE6D8</color>
+    <color name="text_primary">#2F3B2D</color>
+    <color name="text_secondary">#5B6958</color>
+
+    <color name="state_rojo_suave">#F6C7C2</color>
+    <color name="state_naranja_suave">#F6E0C3</color>
+    <color name="state_verde_suave">#CFE8CC</color>
+
+    <color name="card_stroke">#D6CBB7</color>
+    <color name="white_soft">#FFFDF8</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
